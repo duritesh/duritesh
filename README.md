@@ -1,152 +1,155 @@
-# 👋 Hey, I'm Ritesh
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=8A2BE2&center=true&vCenter=true&width=800&lines=BCA+Student;Frontend+Developer;Cybersecurity+Learner;Open+Source+Enthusiast;Building+Cool+Projects+🚀" />
+# 👋 Hey, I'm Ritesh Dubey!
+
+<h3 align="center">BCA Graduate | Cloud Security | Developer</h3>
+
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=23&duration=3000&pause=1000&color=F7B500&center=true&vCenter=true&width=800&lines=Cloud+Security+Graduate+%F0%9F%8E%93;Frontend+Developer+%F0%9F%92%BB;Cybersecurity+Enthusiast+%F0%9F%94%90;Python+%26+Data+Analytics+%F0%9F%93%8A;Always+Learning+%26+Building+%F0%9F%9A%80" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=duritesh&label=PROFILE+VIEWS&color=F7B500&style=flat-square" />
+  <img src="https://img.shields.io/github/followers/duritesh?label=FOLLOWERS&style=flat-square&color=F7B500" />
+</p>
 
 ---
 
-<img align="right" alt="Coding" width="320" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif">
+<img align="right" alt="Coding" width="300" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
 ## 🚀 About Me
 
-* 🎓 Pursuing **BCA**
+- 🎓 BCA Graduate specializing in **Cloud Security**
+- 💻 Interested in **Web Development & Software Engineering**
+- 🔐 Passionate about **Cybersecurity & Cloud Technologies**
+- 🐍 Comfortable working with **Python**
+- 📊 Exploring **Data Analytics, SQL & Excel**
+- 🌱 Always learning, experimenting and building projects.
+- 🎯 Focused on turning ideas into practical solutions.
 
-* 💻 Passionate about **Web Development & Cybersecurity**
-
-* 🔐 Future **Cybersecurity Expert**
-
-* 🌱 Currently learning:
-
-  * Frontend Development
-  * Backend Development
-  * Ethical Hacking
-  * AI & Cloud Technologies
-
-* ⚡ I love building real-world projects and exploring new tech.
+<br clear="right"/>
 
 ---
 
-# 🌐 Connect With Me
+## 🛠️ Tech Stack & Tools
 
-<p align="left">
-<a href="https://github.com/duritesh" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=github" height="50" />
-</a>
+### Programming Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,js,html,css" />
+</p>
 
-<a href="https://linkedin.com/in/duritesh" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=linkedin" height="50" />
-</a>
+### Frameworks & Technologies
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express" />
+</p>
 
-<a href="https://instagram.com/itz_itax_chi" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=instagram" height="50" />
-</a>
+### Database & Analytics
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,mongodb" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
 </p>
 
 ---
 
-# 💻 Tech Stack
+## 💻 Featured Projects
+
+### 🔐 URL Vulnerability Scanner
+A web security project developed as my BCA final-year project.
+
+- URL vulnerability scanning
+- Open port detection
+- XSS vulnerability checks
+- HTTP security header analysis
+- Risk assessment and PDF reports
+
+**Technologies:** JavaScript, Node.js, Express.js
+
+### 🌦️ Weather Application
+- Real-time weather information
+- API integration
+- Responsive user interface
+
+**Technologies:** HTML, CSS, JavaScript
+
+### 🎮 AI Tic Tac Toe
+- Interactive Tic Tac Toe game
+- Minimax algorithm
+- AI-powered opponent
+
+**Technologies:** HTML, CSS, JavaScript
+
+### ⏱️ Stopwatch Application
+- Start, pause and reset functionality
+- Interactive interface
+- Responsive design
+
+**Technologies:** HTML, CSS, JavaScript
+
+### 📊 Data Analytics
+- Data cleaning and analysis
+- Working with structured datasets
+- Exploring meaningful insights
+
+**Technologies:** Microsoft Excel, SQL
+
+---
+
+## 📚 Currently Learning
+
+- 🔐 Cybersecurity & Ethical Hacking
+- ☁️ Cloud Security
+- ⚛️ React.js
+- 🐍 Python Programming
+- 📊 Data Analytics
+- 🤖 Artificial Intelligence
+
+---
+
+## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=html,css,js,react,nodejs,express,mongodb,python,git,github,vscode,linux" />
+  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=duritesh&show_icons=true&theme=tokyonight&hide_border=true&title_color=F7B500&icon_color=F7B500" />
+  <img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=duritesh&theme=tokyonight&hide_border=true" />
 </p>
-
----
-
-# 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-## 🌐 Community Website
-
-✔ Login & Signup
-✔ Messaging System
-✔ User Profiles
-✔ Post Interaction
-✔ Node.js + MongoDB
-
-</td>
-
-<td width="50%">
-
-## 🌦 Weather App
-
-✔ Live Weather Data
-✔ API Integration
-✔ Responsive Design
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
-
-## 🎮 Tic Tac Toe AI
-
-✔ Minimax Algorithm
-✔ Unbeatable AI
-✔ Interactive UI
-
-</td>
-
-<td width="50%">
-
-## 📝 Notes App
-
-✔ Authentication
-✔ CRUD Features
-✔ Secure Backend
-
-</td>
-</tr>
-</table>
-
----
-
-# 📊 GitHub Stats
 
 <p align="center">
-<img width="48%" src="https://github-readme-stats.vercel.app/api?username=duritesh&show_icons=true&theme=radical" />
-
-<img width="48%" src="https://github-readme-streak-stats.herokuapp.com/?user=duritesh&theme=radical" />
+  <img width="50%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=duritesh&layout=compact&theme=tokyonight&hide_border=true&title_color=F7B500" />
 </p>
 
 ---
 
-# 🧠 Currently Learning
+## 🌐 Connect With Me
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=react,nodejs,mongodb,python,linux" />
+  <a href="https://github.com/duritesh">
+    <img src="https://skillicons.dev/icons?i=github" height="45" />
+  </a>
+  <a href="https://linkedin.com/in/duritesh">
+    <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
+  </a>
+  <a href="https://instagram.com/itz_itax_chi">
+    <img src="https://skillicons.dev/icons?i=instagram" height="45" />
+  </a>
 </p>
 
 ---
 
-# 🏆 GitHub Trophies
+## ✨ My Philosophy
 
 <p align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=duritesh&theme=radical&row=1&column=6" />
+  <i>"Learn. Build. Break. Fix. Repeat."</i>
 </p>
-
----
-
-# 📈 Contribution Graph
 
 <p align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=duritesh&theme=react-dark" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=F7B500&center=true&vCenter=true&width=600&lines=Building+Today%2C+Innovating+Tomorrow.;Always+Curious.+Always+Growing.+%F0%9F%9A%80" />
 </p>
 
----
-
-# ✨ Quote of the Day
-
-> “Small progress every day adds up to big results.” 🚀
-
----
+<h3 align="center">⭐ Thanks for visiting my profile! ⭐</h3>
 
 <p align="center">
-<img src="https://komarev.com/ghpvc/?username=duritesh&label=Profile%20Views&color=blueviolet&style=for-the-badge" />
+  Let's connect, collaborate and build something amazing.
 </p>
-
----
-
-<h3 align="center">⭐ Thanks for visiting my profile ⭐</h3>
