@@ -131,7 +131,7 @@ A web security project developed as my BCA final-year project.
   <a href="https://linkedin.com/in/duritesh">
     <img src="https://skillicons.dev/icons?i=linkedin" height="45" />
   </a>
-  <a href="https://instagram.com/itz_itax_chi">
+  <a href="https://instagram.com/">
     <img src="https://skillicons.dev/icons?i=instagram" height="45" />
   </a>
 </p>
